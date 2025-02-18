@@ -1,4 +1,4 @@
-1. Create branch `release` from the main branch (`master`)
+1. Create branch `release` from the main branch (`master`) - that's it! (rest is just old way to release version)
 1. Go to https://s01.oss.sonatype.org/#welcome and login.
 1. Click `Staging Repositories` \
 ![image](https://user-images.githubusercontent.com/25181517/184973973-332ca03a-ba5d-4d43-87bb-717768c9473d.png)
